@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>CineArt Studio — 下载</title>
+    <meta
+      name="description"
+      content="CineArt Studio 影视前期美术概念设计工作台：Windows 安装版与便携版下载、安装说明与更新记录。"
+    />
+    <meta property="og:title" content="CineArt Studio — 下载" />
+    <meta
+      property="og:description"
+      content="影视前期美术概念设计工作台：剧本拆场、方案画布、情绪板、实景堪景与 AI 生图。本地优先，安装版支持自动更新。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./cineart-icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <img class="logo" src="./cineart-icon.svg" alt="CineArt Studio" width="72" height="72" />
+        <p class="eyebrow">影视前期美术概念设计工作台</p>
+        <h1>CineArt Studio</h1>
+        <p class="lead">剧本拆场、方案画布、情绪板、实景堪景与 AI 生图，收进一个纯本地工作台。</p>
+        <p class="version" id="version-line">正在读取版本…</p>
+
+        <div class="actions">
+          <a
+            class="btn btn-primary"
+            id="download-setup"
+            href="https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases"
+            rel="noopener"
+            >下载 Windows 安装版</a
+          >
+          <a
+            class="btn"
+            id="download-portable"
+            href="https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases"
+            rel="noopener"
+            >便携版（免安装）</a
+          >
+        </div>
+        <p class="meta" id="asset-meta"></p>
+        <p class="note" id="platform-note" hidden>当前仅提供 Windows 10/11 x64 版本。</p>
+      </header>
+
+      <section class="panel">
+        <h2>安装前先看一眼</h2>
+        <ol class="tips">
+          <li>
+            <strong>SmartScreen 提示：</strong>安装包未做代码签名，首次运行出现「未知发布者」时点「更多信息 →
+            仍要运行」。
+          </li>
+          <li>
+            <strong>数据位置：</strong>安装版在 <code>%APPDATA%\CineArt-Studio\CineArt-Storage</code>，便携版在
+            exe 同级的 <code>CineArt-Storage\</code>。
+          </li>
+          <li>
+            <strong>升级不丢数据：</strong>覆盖安装与自动更新只替换程序文件，项目、图片、API Key
+            与拆场训练样本都会保留。
+          </li>
+          <li>
+            <strong>自动更新：</strong>安装版启动 5 秒后检查新版本，顶栏出现「发现新版本」即可下载并重启安装；便携版需手动下载新版。
+          </li>
+        </ol>
+      </section>
+
+      <section class="panel">
+        <h2>最新更新</h2>
+        <div class="notes" id="release-notes">
+          暂无更新记录，查看
+          <a href="https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases">全部版本</a>。
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>CineArt Studio · MIT</span>
+        <nav>
+          <a href="https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases">所有版本</a>
+          <a href="https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases">GitHub</a>
+        </nav>
+      </footer>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
