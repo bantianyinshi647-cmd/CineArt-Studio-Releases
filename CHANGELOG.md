@@ -3,6 +3,27 @@
 > `v2.3.2` 起为正式版；`v2.3.1` 及以前为内测版本，版本批次记录见 [DEVLOG.md](./DEVLOG.md)。
 > 安装包与自动更新见 [Releases](https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases)。
 
+## v2.3.3 · 2026-12-04 · 设置中心 · 搜图瀑布流 · 双引擎爬虫
+
+### 工作台
+
+- **方案画布完整缩放**：25%–400%、`Ctrl+滚轮` 鼠标锚点、适配窗口、1:1、空格/中键平移、`Ctrl+0/1/=/−` 快捷键；改用 CSS `zoom` 避免文字发糊与放大裁切。
+- **搜图瀑布流**：默认密排 6 列（响应式 2–6 列），可切大图 3 列；滚动到底自动加载第 2–5 页（上限 360 张），吸顶筛选条、来源状态、空态解释、回顶。
+
+### 搜图与爬虫
+
+- **TMDB 四级路由**：片名 → 关键词 → 人物 → 剧集；场景词走同义词关键词、导演/摄影指导走人物电影年表，未命中时明确说明「TMDB 是影片库，不是场景图库」。
+- **双引擎爬虫**：桌面端隐藏浏览器直取 ShotDeck（可登录）/Shot.cafe/FrameThrower/FilmGrab/ArtStation/Behance/花瓣，服务端 HTTP 适配器兜底；缩略图直显、站点启停、自定义搜索 URL、限速与超时。
+
+### 数据与设置
+
+- **设置中心 5 页签**：外观 / API 与爬虫 / 局域网与数据 / 检查更新 / 关于；API 8 类连通性测试；历史数据源一键导入（保留本地非空 Key）。
+- **稳定数据根与 `settings.json`**：安装版与便携版默认落 `%APPDATA%\CineArt-Studio\CineArt-Storage`（便携版仅在 exe 同级存在 `.portable-data` 时切回同级）；启动读取外观与 API 镜像；30 分钟自动备份、手动快照/恢复、端口与局域网开关。
+
+### 发布
+
+- **`N.ing` 代码签名**：Setup/Portable 的 `Subject/CompanyName/LegalCopyright` 均为 `N.ing`，`latest.yml` SHA512 与签名产物一致；自签名限制见 README。
+
 ## v2.3.2 · 2026-12-04 · 首个正式版
 
 ### 场景与拆场
