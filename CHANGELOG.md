@@ -3,6 +3,19 @@
 > `v2.3.2` 起为正式版；`v2.3.1` 及以前为内测版本，版本批次记录见 [DEVLOG.md](./DEVLOG.md)。
 > 安装包与自动更新见 [Releases](https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases)。
 
+## v2.3.4 · 2026-12-04 · API 预设地址 · 生图模型联动 · 画布滚轮
+
+### 接口配置
+
+- **文字模型预设**：DeepSeek / Gemini（OpenAI 兼容）/ OpenAI / 自定义，切换自动填充接口地址与模型名，支持恢复默认地址。
+- **生图模型预设**：即梦 Seedream / OpenAI GPT-Image / Banana（Nano Banana / Gemini 2.5 Flash Image）/ Gemini Imagen 3（旧）/ 自定义；预填 endpoint/model/protocol。
+- **生图配置与 AI 生图页联动**：设置里新增/删除/编辑模型，AI 生图下拉实时同步；仅展示 endpoint+Key 均已填写的模型，未配置模型禁用生成并引导去设置。
+
+### 画布与稳定性
+
+- **画布滚轮**：普通滚轮按光标锚点缩放（25%–400%），Shift+滚轮滚动，Ctrl+滚轮缩放；外观可切换「滚轮=滚动」。
+- **TMDB 诊断**：默认改用 `api.tmdb.org`（`api.themoviedb.org` 在部分网络被 DNS 污染），旧域作为兜底；请求超时提升到 8s 并自动重试一次，错误区分 DNS/连接/TLS/超时/401/429；新增 `scripts/verify-tmdb.mjs` 用本地 Key 文件做可复现诊断。
+
 ## v2.3.3 · 2026-12-04 · 设置中心 · 搜图瀑布流 · 双引擎爬虫
 
 ### 工作台
