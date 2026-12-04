@@ -4,6 +4,7 @@
 
 - **下载安装**：[https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/](https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/)
 - **全部版本 / 历史安装包**：[Releases](https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases)
+- **更新日志**：[CHANGELOG.md](./CHANGELOG.md)
 
 ## 下载
 

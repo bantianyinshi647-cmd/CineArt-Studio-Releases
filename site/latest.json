@@ -2,7 +2,7 @@
   "version": "2.3.2",
   "tag": "v2.3.2",
   "publishedAt": "2026-12-04T09:25:05Z",
-  "notes": "### 场景与拆场\n\n- **场景归纳引擎重构**：新增行政前缀精准剥离（省/市/县/边境）与场景别名归一（公安局/警局→警察局、剧场→剧院等），支持共轭词根与双向空间合并；《代号：深海》实测 68 个主场景归并为 35 个，105 个次场景零丢失。\n- **规则记忆闭环**：主场景拖拽合并后弹出「记住此规则？」，一键写入别名词典 / 自定义空间词（上限 200 / 300 条）；原「拆场训练中心」升级为「场景词典与规则中心」，支持逐条增删与启停。\n- **场景目录可拖拽缩放**：右边缘拖拽 240–560px，双击复位 304px，窄屏（≤1024px）自动隐藏手柄。\n\n### 词库与检索\n\n- **开源词库离线清洗与合规审计**：新增 `scripts/build-oss-lexicon.mjs`，锁定 8 个开源仓库的 Commit SHA 与协议，离线生成许可审计、地名/取景地/影视参考词库。\n- **按需懒加载**：影视参考词段与取景地图层改为动态 `import()`，主入口包 349.28 KB（保持 < 400 KB 红线）。\n\n### 数据安全\n\n- **升级前自动备份**：服务端新增 `POST /api/backup-db`，升级/迁移前自动备份 `db.json.bak.v2.3.1`。\n\n### 说明\n\n- 便携版（Portable）不自动更新，需要手动下载新版替换。\n- 安装包未做代码签名，首次运行可能出现 SmartScreen「未知发布者」提示。",
+  "notes": "### 场景与拆场\n\n- **场景归纳引擎重构**：精准剥离省/市/县/边境等行政前缀，同时保护「保护区 / 园区 / 生活区」等场景实体；补齐公安局/警局 → 警察局、剧场 → 剧院等别名归一。\n- **规则记忆闭环**：主场景拖拽合并后提示「记住此规则？」，一键写入别名词典 / 自定义空间词（上限 200 / 300 条）；原「拆场训练中心」升级为「场景词典与规则中心」，支持逐条增删与启停。\n- **场景目录可拖拽缩放**：右边缘拖拽 240–560px，双击复位 304px，窄屏（≤1024px）自动隐藏手柄。\n- 以 68 个主场景的剧本实测：归并为 35 个，105 个次场景零丢失。\n\n### 词库与性能\n\n- **离线词库与合规审计**：锁定 8 个开源仓库的 Commit SHA 与协议，离线生成许可审计、地名、取景地与影视参考词库。\n- **按需懒加载**：影视参考词段与取景地图层改为动态加载，主入口包 349.28 KB（保持 < 400 KB）。\n\n### 数据安全\n\n- **升级前自动备份**：升级/迁移前自动生成数据库备份（`db.json.bak.v{旧版本}`）。\n\n### 发布与更新\n\n- GitHub Actions 自动构建 Windows 安装版与便携版；安装版支持自动更新，升级不覆盖项目、图片、API Key 与训练样本。\n- 官方下载页上线，展示版本、安装包大小与更新说明。\n\n### 说明\n\n- 便携版（Portable）不自动更新，需要手动下载新版替换。\n- 安装包未做代码签名，首次运行可能出现 SmartScreen「未知发布者」提示。",
   "siteUrl": "https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/",
   "releasesUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases",
   "repoUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio",
@@ -12,28 +12,28 @@
       "size": 164879182,
       "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Portable.exe",
       "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Portable.exe",
-      "downloads": 0
+      "downloads": 1
     },
     {
       "name": "CineArt-Studio_V2.3.2_Setup.exe",
       "size": 205992316,
       "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe",
       "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe",
-      "downloads": 0
+      "downloads": 2
     },
     {
       "name": "CineArt-Studio_V2.3.2_Setup.exe.blockmap",
       "size": 214157,
       "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe.blockmap",
       "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe.blockmap",
-      "downloads": 0
+      "downloads": 2
     },
     {
       "name": "latest.yml",
       "size": 359,
       "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/latest.yml",
       "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/latest.yml",
-      "downloads": 0
+      "downloads": 4
     }
   ]
 }
