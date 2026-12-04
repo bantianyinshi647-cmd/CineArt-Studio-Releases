@@ -1,10 +1,39 @@
 {
-  "version": "",
-  "tag": "",
-  "publishedAt": "",
-  "notes": "",
+  "version": "2.3.1",
+  "tag": "v2.3.1",
+  "publishedAt": "2026-12-04T08:56:13Z",
+  "notes": "CineArt Studio v2.3.1",
   "siteUrl": "https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/",
   "releasesUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases",
   "repoUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio",
-  "assets": []
+  "assets": [
+    {
+      "name": "CineArt-Studio_V2.3.1_Portable.exe",
+      "size": 164835839,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Portable.exe",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Portable.exe",
+      "downloads": 0
+    },
+    {
+      "name": "CineArt-Studio_V2.3.1_Setup.exe",
+      "size": 205953841,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe",
+      "downloads": 0
+    },
+    {
+      "name": "CineArt-Studio_V2.3.1_Setup.exe.blockmap",
+      "size": 214459,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe.blockmap",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe.blockmap",
+      "downloads": 0
+    },
+    {
+      "name": "latest.yml",
+      "size": 359,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/latest.yml",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/latest.yml",
+      "downloads": 0
+    }
+  ]
 }
