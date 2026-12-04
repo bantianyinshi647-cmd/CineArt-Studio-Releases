@@ -2,7 +2,7 @@
   "version": "2.3.1",
   "tag": "v2.3.1",
   "publishedAt": "2026-12-04T08:56:13Z",
-  "notes": "CineArt Studio v2.3.1",
+  "notes": "### 发布与更新\n\n- 新增 GitHub Releases 发布链路：私有源码库推送 `v*.*.*` tag 后自动构建 Windows 安装版、便携版并发布。\n- 安装版接入自动更新：启动 5 秒后检查新版本，顶栏提示「发现新版本」→ 下载 → 一键重启安装，用户项目、图片、API Key 与拆场训练样本不受影响。\n- 新增官方下载页（GitHub Pages）：版本号、安装包大小、更新日志与安装说明一页看全。\n\n### 说明\n\n- 便携版（Portable）不自动更新，需要手动下载新版替换。\n- 安装包未做代码签名，首次运行可能出现 SmartScreen「未知发布者」提示。",
   "siteUrl": "https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/",
   "releasesUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases",
   "repoUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio",
