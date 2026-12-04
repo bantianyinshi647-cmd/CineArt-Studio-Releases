@@ -1,38 +1,38 @@
 {
-  "version": "2.3.1",
-  "tag": "v2.3.1",
-  "publishedAt": "2026-12-04T09:08:46Z",
-  "notes": "### 发布与更新\n\n- 新增 GitHub Releases 发布链路：私有源码库推送 `v*.*.*` tag 后自动构建 Windows 安装版、便携版并发布。\n- 安装版接入自动更新：启动 5 秒后检查新版本，顶栏提示「发现新版本」→ 下载 → 一键重启安装，用户项目、图片、API Key 与拆场训练样本不受影响。\n- 新增官方下载页（GitHub Pages）：版本号、安装包大小、更新日志与安装说明一页看全。\n\n### 说明\n\n- 便携版（Portable）不自动更新，需要手动下载新版替换。\n- 安装包未做代码签名，首次运行可能出现 SmartScreen「未知发布者」提示。",
+  "version": "2.3.2",
+  "tag": "v2.3.2",
+  "publishedAt": "2026-12-04T09:25:05Z",
+  "notes": "### 场景与拆场\n\n- **场景归纳引擎重构**：新增行政前缀精准剥离（省/市/县/边境）与场景别名归一（公安局/警局→警察局、剧场→剧院等），支持共轭词根与双向空间合并；《代号：深海》实测 68 个主场景归并为 35 个，105 个次场景零丢失。\n- **规则记忆闭环**：主场景拖拽合并后弹出「记住此规则？」，一键写入别名词典 / 自定义空间词（上限 200 / 300 条）；原「拆场训练中心」升级为「场景词典与规则中心」，支持逐条增删与启停。\n- **场景目录可拖拽缩放**：右边缘拖拽 240–560px，双击复位 304px，窄屏（≤1024px）自动隐藏手柄。\n\n### 词库与检索\n\n- **开源词库离线清洗与合规审计**：新增 `scripts/build-oss-lexicon.mjs`，锁定 8 个开源仓库的 Commit SHA 与协议，离线生成许可审计、地名/取景地/影视参考词库。\n- **按需懒加载**：影视参考词段与取景地图层改为动态 `import()`，主入口包 349.28 KB（保持 < 400 KB 红线）。\n\n### 数据安全\n\n- **升级前自动备份**：服务端新增 `POST /api/backup-db`，升级/迁移前自动备份 `db.json.bak.v2.3.1`。\n\n### 说明\n\n- 便携版（Portable）不自动更新，需要手动下载新版替换。\n- 安装包未做代码签名，首次运行可能出现 SmartScreen「未知发布者」提示。",
   "siteUrl": "https://bantianyinshi647-cmd.github.io/CineArt-Studio-Releases/",
   "releasesUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases",
   "repoUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio",
   "assets": [
     {
-      "name": "CineArt-Studio_V2.3.1_Portable.exe",
-      "size": 164835839,
-      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Portable.exe",
-      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Portable.exe",
+      "name": "CineArt-Studio_V2.3.2_Portable.exe",
+      "size": 164879182,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Portable.exe",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Portable.exe",
       "downloads": 0
     },
     {
-      "name": "CineArt-Studio_V2.3.1_Setup.exe",
-      "size": 205953840,
-      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe",
-      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe",
+      "name": "CineArt-Studio_V2.3.2_Setup.exe",
+      "size": 205992316,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe",
       "downloads": 0
     },
     {
-      "name": "CineArt-Studio_V2.3.1_Setup.exe.blockmap",
-      "size": 214459,
-      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe.blockmap",
-      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/CineArt-Studio_V2.3.1_Setup.exe.blockmap",
+      "name": "CineArt-Studio_V2.3.2_Setup.exe.blockmap",
+      "size": 214157,
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe.blockmap",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/CineArt-Studio_V2.3.2_Setup.exe.blockmap",
       "downloads": 0
     },
     {
       "name": "latest.yml",
       "size": 359,
-      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/latest.yml",
-      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.1/latest.yml",
+      "url": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/latest.yml",
+      "downloadUrl": "https://github.com/bantianyinshi647-cmd/CineArt-Studio-Releases/releases/download/v2.3.2/latest.yml",
       "downloads": 0
     }
   ]
